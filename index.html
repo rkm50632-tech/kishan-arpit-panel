@@ -1,1 +1,101 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KISHAN ARPIT PANEL</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#160c07;color:white;font-family:Arial}
+header{background:#291307;padding:22px;text-align:center;border-bottom:2px solid #ff7900}
+.logo{font-size:24px;font-weight:bold;color:#ff8500}
+nav{display:flex;justify-content:center;gap:18px;padding:15px;background:#211108;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+.container{max-width:850px;margin:auto;padding:20px}
+.hero{text-align:center;padding:35px 10px}
+.hero h1{color:#ff8500;font-size:30px}
+.hero p{color:#d5b49c}
+.card{background:#2b180e;border:1px solid #704321;border-radius:14px;padding:20px;margin:15px 0}
+h2{color:#ff8500}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.item{background:#3a2115;padding:18px;border-radius:10px;text-align:center}
+button{background:#ff7900;color:white;border:0;border-radius:8px;padding:13px;width:100%;font-weight:bold;cursor:pointer}
+input{width:100%;padding:13px;margin:8px 0;background:#170d08;color:white;border:1px solid #704321;border-radius:8px}
+.price{color:#ffad57}
+footer{text-align:center;padding:25px;color:#b9a18d}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">🔥 KISHAN ARPIT PANEL</div>
+<p>POWER UP YOUR GROWTH</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#signup">Signup</a>
+<a href="#support">Support</a>
+</nav>
+
+<div class="container">
+
+<section class="hero" id="home">
+<h1>WELCOME TO KISHAN ARPIT PANEL</h1>
+<p>Your Social Media Marketing Hub</p>
+</section>
+
+<section class="card" id="signup">
+<h2>Create Your Account</h2>
+<input placeholder="Your Name">
+<input type="email" placeholder="Email Address">
+<input placeholder="Username">
+<input type="password" placeholder="Password">
+<button onclick="alert('Demo only. Secure account registration will be added with a backend.')">CREATE ACCOUNT</button>
+</section>
+
+<section class="card" id="services">
+<h2>Our Platforms</h2>
+<div class="grid">
+<div class="item">📸<br>Instagram</div>
+<div class="item">▶️<br>YouTube</div>
+<div class="item">📘<br>Facebook</div>
+<div class="item">✈️<br>Telegram</div>
+<div class="item">𝕏<br>Twitter</div>
+<div class="item">🎵<br>TikTok</div>
+</div>
+</section>
+
+<section class="card">
+<h2>Our Services</h2>
+<div class="item">Social Media Advertising</div><br>
+<div class="item">Content Promotion</div><br>
+<div class="item">Post Design & Branding</div><br>
+<div class="item">Campaign Management</div><br>
+<div class="item">Social Media Analytics</div>
+</section>
+
+<section class="card">
+<h2>Wallet / Add Funds</h2>
+<p>Payment facilities will be activated after secure payment verification setup.</p>
+<input type="number" id="amount" placeholder="Enter Amount ₹" min="1">
+<button onclick="alert('Payment gateway setup is required before accepting payments.')">ADD FUNDS</button>
+</section>
+
+<section class="card" id="support">
+<h2>Customer Support</h2>
+<p>Need help? Contact our support team.</p>
+</section>
+
+</div>
+
+<footer>
+© 2026 KISHAN ARPIT PANEL<br>
+All Rights Reserved
+</footer>
+
+</body>
+</html>
